@@ -15,7 +15,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aga-pay.com"),
+  metadataBase: new URL("https://aga-pay.aganox.in"),
   title: "aga-pay — Payroll and HR for Indian businesses",
   description:
     "Payroll and HR software for Indian businesses: salary structures, leave and attendance, monthly payroll with approval, and payslips. Early access is open.",
