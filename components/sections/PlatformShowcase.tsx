@@ -12,8 +12,8 @@ export function PlatformShowcase() {
     <section id="product" className="py-20 lg:py-28">
       <Container>
         <SectionHeading
-          title="One AI-native platform for HR and payroll"
-          subtitle="Unify employee records, attendance, leave, salary, and Indian statutory payroll — with an intelligent layer that helps you analyze, automate, and approve."
+          title="One place for HR and payroll"
+          subtitle="Employee records, attendance, leave, salary and payroll in one system, with approval before anything is final."
         />
 
         <motion.div

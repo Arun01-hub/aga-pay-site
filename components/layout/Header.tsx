@@ -62,13 +62,7 @@ export function Header() {
           </nav>
 
           <div className="hidden items-center gap-4 md:flex">
-            <Link
-              href={siteConfig.links.login}
-              className="text-sm font-medium text-muted transition-colors hover:text-foreground"
-            >
-              Login
-            </Link>
-            <Button href={siteConfig.links.startFree} size="sm">
+            <Button href={siteConfig.links.earlyAccess} size="sm">
               {heroContent.primaryCta}
             </Button>
           </div>
@@ -101,22 +95,15 @@ export function Header() {
               ))}
             </nav>
             <div className="mt-4 flex flex-col gap-3 border-t border-border pt-4">
-              <Link
-                href={siteConfig.links.login}
-                className="px-3 py-2.5 text-sm font-medium text-muted"
-                onClick={() => setMobileOpen(false)}
-              >
-                Login
-              </Link>
               <Button
-                href={siteConfig.links.startFree}
+                href={siteConfig.links.earlyAccess}
                 className="w-full text-center"
                 onClick={() => setMobileOpen(false)}
               >
                 {heroContent.primaryCta}
               </Button>
               <Button
-                href={siteConfig.links.demo}
+                href={siteConfig.links.features}
                 variant="outline"
                 className="w-full text-center"
                 onClick={() => setMobileOpen(false)}

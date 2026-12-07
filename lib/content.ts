@@ -1,323 +1,275 @@
+/* ---------------------------------------------------------------------------
+ * Marketing copy
+ *
+ * Every claim here must match the product as it is. Mark each feature with
+ * its real status: "available" (in the product today), "in-development"
+ * (in the version 1.0 scope) or "planned" (on the roadmap, after 1.0).
+ * Do not add testimonials, customer names or metrics until they are real.
+ * ------------------------------------------------------------------------- */
+
 export const siteConfig = {
   name: "aga-pay",
-  tagline: "AI-Powered HR & Payroll for Modern Indian Businesses",
+  tagline: "Payroll and HR for Indian businesses",
   description:
-    "An AI-native HR and payroll platform for Indian businesses. Automate HR operations, simplify payroll, uncover insights, and let AI handle repetitive work — while you stay in control.",
-  positioning:
-    "aga-pay is not just another HRMS with a chatbot. It is an AI-native HR and payroll platform designed to make Indian payroll and HR operations simpler, safer, and more automated.",
+    "Payroll and HR software for Indian businesses. Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
   links: {
-    login: "#",
-    demo: "#ai-in-action",
-    startFree: "#pricing",
+    earlyAccess: "/#early-access",
+    features: "/#features",
   },
 };
 
 export const navLinks = [
-  { label: "Product", href: "#product" },
-  { label: "Features", href: "#features" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Resources", href: "#faq" },
+  { label: "Product", href: "/#product" },
+  { label: "Features", href: "/#features" },
+  { label: "Pricing", href: "/#pricing" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 export const heroContent = {
-  badge: "AI-native HR & Payroll",
-  headline: "AI-Powered HR & Payroll for",
-  headlineHighlight: "Modern Indian Businesses",
+  badge: "Early access is open",
+  headline: "Payroll and HR for",
+  headlineHighlight: "Indian businesses",
   subheadline:
-    "Automate HR operations, simplify payroll, uncover insights, and let AI handle repetitive work — while you stay in control.",
-  primaryCta: "Get Started",
-  secondaryCta: "See AI in Action",
+    "Salary structures, leave and attendance, monthly payroll runs you approve, and payslips, all in one place.",
+  primaryCta: "Join early access",
+  secondaryCta: "See what's included",
 };
 
-export const aiWorkflowSteps = [
-  { label: "Ask AI", description: "Use natural language instead of hunting through menus." },
-  { label: "Upload Data", description: "Import spreadsheets and documents with AI-assisted mapping." },
-  { label: "Analyze", description: "Surface patterns, exceptions, and payroll anomalies." },
-  { label: "Automate", description: "Run repeatable HR and payroll workflows with guardrails." },
-  { label: "Review", description: "Inspect AI-prepared outputs with full context and audit trails." },
-  { label: "Approve", description: "Human sign-off on sensitive payroll and HR actions." },
-  { label: "Stay in Control", description: "Business rules, permissions, and security stay in your hands." },
-];
+export type FeatureStatus = "available" | "in-development" | "planned";
 
-export const aiExamplePrompts = [
-  {
-    prompt: "Prepare September Payroll",
-    description:
-      "AI analyzes attendance, leave, salary changes, overtime, deductions, and payroll exceptions, then prepares the payroll for human approval.",
-  },
-  {
-    prompt: "Why did Ravi's salary change this month?",
-    description:
-      "AI explains the salary difference using the actual payroll calculation and underlying records — not generic guesses.",
-  },
-];
-
-export const aiLayerPoints = [
-  "Understand HR and payroll data in plain language",
-  "Import, organize, and validate employee and salary data",
-  "Detect anomalies before payroll is finalized",
-  "Prepare payroll runs for review — calculations follow your rules",
-  "Explain payslips and salary changes with traceable sources",
-  "Generate HR documents and answer employee questions",
-  "Automate repetitive workflows with human approval where it matters",
-  "Give managers insights without exporting spreadsheets",
-];
+export const featureStatusLabels: Record<FeatureStatus, string> = {
+  available: "Built",
+  "in-development": "In development",
+  planned: "Planned",
+};
 
 export type FeatureCategoryId =
-  | "ai-hr"
-  | "ai-payroll"
   | "hr-payroll"
   | "indian-payroll"
   | "data-migration"
-  | "security";
+  | "security"
+  | "ai";
 
 export const featureCategories: {
   id: FeatureCategoryId;
   title: string;
   subtitle: string;
-  features: { name: string; description?: string }[];
+  features: { name: string; description?: string; status: FeatureStatus }[];
 }[] = [
-  {
-    id: "ai-hr",
-    title: "AI-Powered HR",
-    subtitle: "An intelligent layer across onboarding, attendance, leave, documents, and employee support.",
-    features: [
-      { name: "AI HR Assistant", description: "Ask questions and take action in natural language." },
-      { name: "AI Employee Onboarding", description: "Guide new hires and HR through setup steps." },
-      { name: "AI Attendance Assistant", description: "Resolve attendance queries and exceptions faster." },
-      { name: "AI Leave Assistant", description: "Apply policies and balances with clear explanations." },
-      { name: "AI HR Knowledge Assistant", description: "Instant answers from your HR policies and handbook." },
-      { name: "AI HR Document Generator", description: "Draft letters and HR documents from templates and data." },
-      { name: "AI HR Analytics", description: "Turn workforce data into actionable insights." },
-      { name: "AI Management Copilot", description: "Help managers with team HR context and decisions." },
-      { name: "Employee AI Assistant", description: "Self-service for payslips, leave, and HR questions." },
-    ],
-  },
-  {
-    id: "ai-payroll",
-    title: "AI-Powered Payroll",
-    subtitle: "Prepare and explain payroll with AI — approvals and calculations remain under your control.",
-    features: [
-      { name: "AI Payroll Copilot", description: "End-to-end help preparing and reviewing payroll cycles." },
-      { name: "AI Payroll Preparation", description: "Consolidate inputs and draft a run for approval." },
-      { name: "AI Payroll Anomaly Detection", description: "Flag outliers before amounts are finalized." },
-      { name: "AI Payroll Insights", description: "Trends, cost drivers, and variance explanations." },
-      { name: "AI Payslip Explainer", description: "Break down any payslip line by line." },
-      { name: "AI Workflow Automation", description: "Automate recurring payroll tasks with checkpoints." },
-      { name: "Human Approval Workflows", description: "Required sign-off on sensitive payroll actions." },
-    ],
-  },
   {
     id: "hr-payroll",
     title: "HR & Payroll",
-    subtitle: "Complete core HRMS and payroll operations in one unified system.",
+    subtitle: "Employee records, leave, attendance and a monthly payroll run in one system.",
     features: [
-      { name: "Employee Management" },
-      { name: "Attendance Management" },
-      { name: "Leave Management" },
-      { name: "Salary Management" },
-      { name: "Payroll Management" },
-      { name: "Payslip Management" },
-      { name: "Full & Final Settlement" },
-      { name: "Salary Revision & Arrears" },
-      { name: "Overtime & LOP Management" },
-      { name: "Payroll Reports & Exports" },
+      { name: "Employee records", description: "Departments, managers and employee profiles.", status: "available" },
+      { name: "Leave management", description: "Leave types, holidays, balances and approvals.", status: "available" },
+      { name: "Attendance", description: "Approved leave flows into attendance automatically.", status: "available" },
+      { name: "Salary structures", description: "Earnings and deductions as fixed amounts, percentages or formulas.", status: "available" },
+      { name: "Monthly payroll run", description: "Calculate, adjust, approve and lock, with an audit entry at each step.", status: "available" },
+      { name: "Loss of pay", description: "Unpaid leave and absences reduce pay automatically.", status: "available" },
+      { name: "Salary revisions and arrears", description: "Dated revisions, with arrears added to the next run.", status: "available" },
+      { name: "Payslips", description: "On screen and as PDF.", status: "available" },
+      { name: "Payroll reports", description: "Payroll register and summaries as CSV, Excel or PDF.", status: "available" },
+      { name: "Bank payout file", description: "Net pay per employee, ready for your bank.", status: "in-development" },
+      { name: "More languages", description: "English and Tamil today; Hindi, Bengali, Marathi, Telugu, Malayalam and Kannada to follow.", status: "in-development" },
+      { name: "Full and final settlement", status: "planned" },
     ],
   },
   {
     id: "indian-payroll",
     title: "Indian Payroll",
-    subtitle: "Built for statutory compliance and multi-location Indian businesses.",
+    subtitle: "Statutory deductions for Indian employers, checked by a payroll professional before launch.",
     features: [
-      { name: "PF Support" },
-      { name: "ESI Support" },
-      { name: "Professional Tax Support" },
-      { name: "TDS Support" },
-      { name: "Financial Year Management" },
-      { name: "Statutory Reports & Exports" },
-      { name: "Multi-Location Support" },
-      { name: "CA / Accountant Access" },
+      { name: "Provident fund", description: "Wage ceiling, employee and employer shares.", status: "in-development" },
+      { name: "ESI", description: "Eligibility by wage, employee and employer contributions.", status: "in-development" },
+      { name: "Professional tax", description: "Income slabs you can edit for your state.", status: "in-development" },
+      { name: "TDS on salary", status: "in-development" },
+      { name: "Labour welfare fund", status: "in-development" },
+      { name: "Statutory summaries", description: "Monthly PF, ESI and professional tax summaries for your accountant.", status: "in-development" },
+      { name: "Statutory returns and Form 16", status: "planned" },
     ],
   },
   {
     id: "data-migration",
-    title: "Smart Data & Migration",
-    subtitle: "Move off spreadsheets and legacy tools with AI-assisted imports and validation.",
+    title: "Moving In",
+    subtitle: "Bring your employees and salaries across from Excel or another payroll tool.",
     features: [
-      { name: "AI Excel/CSV Data Import", description: "Map columns and clean data with guided AI assistance." },
-      { name: "AI Document Data Extraction", description: "Pull fields from HR documents into structured records." },
-      { name: "Employee Data Migration" },
-      { name: "Salary Data Migration" },
-      { name: "Automated Data Validation", description: "Catch inconsistencies before they hit payroll." },
+      { name: "Employee and salary import", description: "Upload Excel or CSV, with errors reported before anything is saved.", status: "in-development" },
+      { name: "Year-to-date figures", description: "Opening totals, so you can switch in the middle of the year.", status: "in-development" },
+      { name: "Attendance import", status: "planned" },
     ],
   },
   {
     id: "security",
     title: "Security & Control",
-    subtitle: "Enterprise-grade security with explicit control over what AI can do.",
+    subtitle: "Decide who sees salaries, and keep a record of every payroll step.",
     features: [
-      { name: "Role-Based Access Control" },
-      { name: "Multi-Tenant Security" },
-      { name: "Data Encryption" },
-      { name: "Secure AI Gateway" },
-      { name: "AI Action Controls" },
-      { name: "Audit Logs" },
-      { name: "AI Activity Audit Trail" },
-      { name: "Human Approval for Sensitive Actions" },
+      { name: "Permissions by role", description: "Control who can view, edit and approve payroll.", status: "available" },
+      { name: "Approval before payroll is final", description: "A run is approved, then locked so it can't change.", status: "available" },
+      { name: "Payroll audit trail", description: "Who calculated, changed, approved and locked each run, and when.", status: "available" },
+      { name: "Your own address and isolated data", description: "Each business on its own subdomain, with its data kept apart.", status: "in-development" },
+      { name: "One sign-in across Aganox apps", status: "in-development" },
+    ],
+  },
+  {
+    id: "ai",
+    title: "AI Assistant",
+    subtitle: "An assistant that prepares and explains payroll. You approve everything it prepares.",
+    features: [
+      { name: "Payroll preparation", description: "Gathers attendance, leave and salary changes into a draft run for your review.", status: "planned" },
+      { name: "Payslip explainer", description: "Explains why a salary changed, line by line, from the actual calculation.", status: "planned" },
+      { name: "Anomaly checks", description: "Flags unusual amounts before a run is approved.", status: "planned" },
+      { name: "Assisted import", description: "Matches your spreadsheet columns to aga-pay's fields.", status: "planned" },
     ],
   },
 ];
 
+export const roadmapContent = {
+  badge: "Planned — not in the first release",
+  title: "Coming later: an assistant that prepares payroll for your approval",
+  subtitle:
+    "We plan to add AI that does the gathering and explaining, while calculations keep following your rules and nothing is final until a person approves it.",
+  examples: [
+    {
+      prompt: "Prepare April payroll",
+      description:
+        "The assistant collects attendance, leave and salary changes, then prepares the run for you to review and approve.",
+    },
+    {
+      prompt: "Why did Ravi's salary change this month?",
+      description:
+        "The assistant explains the difference from the actual payroll calculation, such as a revision or unpaid days.",
+    },
+  ],
+};
+
 export const platformHighlights = [
-  "Natural language across HR & payroll",
-  "AI prepares — you review and approve",
-  "Indian statutory compliance built in",
-  "Full audit trail for AI and human actions",
+  "Payroll runs you approve before they lock",
+  "Leave and attendance flow into loss of pay",
+  "An audit entry at every payroll step",
+  "In the cloud, with a server edition to follow",
 ];
 
 export const benefits = [
-  "Ask AI instead of clicking through complex menus",
-  "Upload Excel, CSV, and documents with smart import",
-  "Analyze attendance, leave, and payroll exceptions",
-  "Automate onboarding, documents, and workflows",
-  "Review AI-prepared payroll with full traceability",
-  "Approve sensitive actions with role-based control",
+  "Leave and attendance feed payroll, so loss of pay isn't argued over every month",
+  "Every run is calculated, reviewed, approved and then locked",
+  "Payslips as PDF, and the payroll register as CSV, Excel or PDF",
+  "Salary revisions and arrears carried into the next run",
+  "Permissions decide who can see and approve salaries",
 ];
 
-export const trustedByLogos = [
-  "Northline India",
-  "BrightCo",
-  "Summit HR",
-  "Vertex Labs",
-  "ClearPath",
-  "Horizon Co",
-];
-
-export const integrations = ["Tally", "Zoho Books", "Google Workspace", "Microsoft 365"];
-
-export const testimonials = [
-  {
-    quote:
-      "We stopped living in spreadsheets. AI prepares our monthly payroll run, and our HR lead approves it in one sitting — PF and TDS included.",
-    name: "Priya Sharma",
-    role: "Head of HR",
-    company: "BrightCo",
-    initials: "PS",
-    color: "bg-indigo-500",
-  },
-  {
-    quote:
-      "Managers ask 'why did this payslip change?' and get real answers tied to attendance and revisions. It's not a chatbot bolt-on — AI is in the workflow.",
-    name: "Arjun Mehta",
-    role: "Finance Director",
-    company: "Summit HR",
-    initials: "AM",
-    color: "bg-teal-500",
-  },
-  {
-    quote:
-      "Migrating 200 employees from Excel took days, not weeks. AI import caught bad salary rows before we ran our first statutory export.",
-    name: "Kavita Reddy",
-    role: "COO",
-    company: "ClearPath",
-    initials: "KR",
-    color: "bg-violet-500",
-  },
+export const payrollMonthSteps = [
+  { label: "Draft", description: "Start the month's run." },
+  { label: "Calculated", description: "Salaries, deductions and loss of pay worked out from your rules." },
+  { label: "Reviewed", description: "Adjust any line before it goes for approval." },
+  { label: "Approved", description: "An authorised person signs off." },
+  { label: "Locked", description: "The run can no longer change. Payslips are issued." },
 ];
 
 export const pricingTiers = [
   {
     name: "Starter",
-    price: { monthly: 0, annual: 0 },
-    description: "For small teams exploring AI-assisted HR and payroll basics.",
+    price: "Free",
+    description: "For small teams.",
     features: [
       "Up to 10 employees",
-      "Core HR & payslips",
-      "AI assistant (limited)",
+      "Monthly payroll and payslips",
+      "Leave and attendance",
       "Email support",
     ],
-    cta: "Get Started",
-    highlighted: false,
+    cta: "Join early access",
+    href: "/#early-access",
+    badge: null as string | null,
   },
   {
     name: "Growth",
-    price: { monthly: 49, annual: 39 },
-    description: "For growing Indian businesses that need full AI-native HR and payroll.",
+    price: "Announced at launch",
+    description: "For businesses with more than 10 employees.",
     features: [
-      "Up to 100 employees",
-      "AI payroll preparation & insights",
-      "PF, ESI, PT & TDS support",
-      "Human approval workflows",
+      "More than 10 employees",
+      "Statutory deductions as they are released",
+      "Employee and salary import",
       "Priority support",
+      "First three businesses: three months free",
     ],
-    cta: "Get Started",
-    highlighted: true,
+    cta: "Join early access",
+    href: "/#early-access",
+    badge: "Early access offer" as string | null,
   },
   {
-    name: "Enterprise",
-    price: { monthly: null, annual: null },
-    description: "For larger organizations with multi-location payroll and advanced AI controls.",
+    name: "Server edition",
+    price: "Contact us",
+    description: "For organisations that want aga-pay on their own server.",
     features: [
-      "Unlimited employees",
-      "Secure AI gateway & audit trails",
-      "CA / accountant access",
-      "Custom approval policies",
-      "Dedicated onboarding",
+      "Installed on your own server",
+      "Your data stays on your premises",
+      "Follows the cloud version",
     ],
-    cta: "Contact Sales",
-    highlighted: false,
+    cta: "Ask about it",
+    href: "/#early-access",
+    badge: null as string | null,
   },
 ];
 
 export const faqItems = [
   {
-    question: "Is aga-pay just a chatbot on top of an HRMS?",
+    question: "Can I use aga-pay today?",
     answer:
-      "No. AI is embedded across HR and payroll workflows — import, preparation, anomaly detection, document generation, and explanations. Sensitive calculations and approvals still follow your business rules and authorized users.",
+      "Not yet. We are working with our first businesses now, ahead of launch in 2027. Join early access and we'll be in touch to show you aga-pay and talk about your payroll.",
   },
   {
-    question: "Does AI run payroll without human oversight?",
+    question: "Which statutory deductions do you support?",
     answer:
-      "No. AI can prepare payroll, highlight exceptions, and explain results, but final payroll actions require appropriate human review and approval. Audit logs capture both AI and user activity.",
+      "aga-pay can already hold provident fund and professional tax as simple salary rules. Full support for provident fund, ESI, professional tax by state slab, labour welfare fund and TDS on salary is in development, and a payroll professional will check the calculations before launch.",
   },
   {
-    question: "Does aga-pay support Indian statutory payroll?",
+    question: "Is aga-pay AI-powered?",
     answer:
-      "Yes. The platform supports PF, ESI, Professional Tax, TDS, financial year management, statutory reports, and multi-location operations — with CA and accountant access where you need it.",
+      "Not yet. An assistant that prepares payroll for your approval and explains payslips is on our roadmap. Calculations will always follow your rules, and nothing will be final until a person approves it.",
   },
   {
-    question: "Can we migrate from Excel or another HRMS?",
+    question: "Can we move from Excel or another payroll tool?",
     answer:
-      "Yes. Use AI-assisted Excel/CSV import, document extraction, and automated validation to migrate employee and salary data. We help you verify before your first live payroll run.",
+      "Excel and CSV import for employees and salaries is in development, along with year-to-date figures so you can switch in the middle of the year.",
   },
   {
-    question: "How do employees interact with AI?",
+    question: "Which languages does aga-pay support?",
     answer:
-      "Employees can use the Employee AI Assistant for payslip questions, leave balances, and policy answers — grounded in your data and permissions, not generic responses.",
+      "English and Tamil today. Hindi, Bengali, Marathi, Telugu, Malayalam and Kannada are in development.",
   },
   {
-    question: "Do you offer a free trial?",
+    question: "Is it in the cloud, or on our own server?",
     answer:
-      "Yes. Start on the Starter plan at no cost, or try Growth features with a 14-day trial. No credit card required to get started.",
+      "aga-pay runs in the cloud, with each business on its own address. A server edition that you install on your own server will follow.",
+  },
+  {
+    question: "How much does it cost?",
+    answer:
+      "Free for up to 10 employees. Pricing above that will be announced at launch. The first three businesses with more than 10 employees get three months free.",
   },
 ];
 
+export const earlyAccessContent = {
+  title: "Join early access",
+  subtitle:
+    "Tell us about your business and we'll get in touch to show you aga-pay. The first three businesses with more than 10 employees get three months free.",
+  privacyNote:
+    "We use these details only to contact you about aga-pay. We don't share them with anyone else.",
+  employeeBands: [
+    { value: "2-10", label: "2 to 10" },
+    { value: "11-50", label: "11 to 50" },
+    { value: "51-100", label: "51 to 100" },
+    { value: "101-300", label: "101 to 300" },
+    { value: "301-1000", label: "301 to 1,000" },
+    { value: "1000+", label: "More than 1,000" },
+  ],
+};
+
 export const footerLinks = {
   product: [
-    { label: "Features", href: "#features" },
-    { label: "Pricing", href: "#pricing" },
-    { label: "AI in action", href: "#ai-in-action" },
-    { label: "Security", href: "#features" },
+    { label: "Features", href: "/#features" },
+    { label: "Pricing", href: "/#pricing" },
+    { label: "FAQ", href: "/#faq" },
   ],
-  company: [
-    { label: "About", href: "#" },
-    { label: "Blog", href: "#" },
-    { label: "Careers", href: "#" },
-    { label: "Contact", href: "#" },
-  ],
-  legal: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Service", href: "#" },
-    { label: "Cookie Policy", href: "#" },
-  ],
+  company: [{ label: "Contact", href: "/#early-access" }],
 };

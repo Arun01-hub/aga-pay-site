@@ -15,7 +15,7 @@ export function FAQ() {
       <Container>
         <SectionHeading
           title="Frequently asked questions"
-          subtitle="Everything you need to know about getting started with aga-pay."
+          subtitle="Where aga-pay is today, and what comes next."
         />
 
         <div className="mx-auto mt-16 max-w-3xl divide-y divide-border rounded-2xl border border-border bg-white">

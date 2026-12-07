@@ -1,15 +1,13 @@
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
-import { TrustedBy } from "@/components/sections/TrustedBy";
-import { AIInAction } from "@/components/sections/AIInAction";
 import { Features } from "@/components/sections/Features";
 import { PlatformShowcase } from "@/components/sections/PlatformShowcase";
 import { Benefits } from "@/components/sections/Benefits";
-import { Testimonials } from "@/components/sections/Testimonials";
+import { Roadmap } from "@/components/sections/Roadmap";
 import { Pricing } from "@/components/sections/Pricing";
 import { FAQ } from "@/components/sections/FAQ";
-import { FinalCTA } from "@/components/sections/FinalCTA";
+import { EarlyAccess } from "@/components/sections/EarlyAccess";
 
 export default function Home() {
   return (
@@ -17,15 +15,13 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <TrustedBy />
-        <AIInAction />
-        <Features />
         <PlatformShowcase />
+        <Features />
         <Benefits />
-        <Testimonials />
+        <Roadmap />
         <Pricing />
         <FAQ />
-        <FinalCTA />
+        <EarlyAccess />
       </main>
       <Footer />
     </>

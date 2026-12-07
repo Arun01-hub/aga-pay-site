@@ -6,7 +6,10 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "preview": "next build && npx wrangler@4.171.1 d1 migrations apply aga-pay-waitlist --local && npx wrangler@4.171.1 dev",
+    "waitlist:local": "npx wrangler@4.171.1 d1 execute aga-pay-waitlist --local --command \"SELECT created_at, name, email, company, employees, state, message FROM waitlist ORDER BY created_at DESC\"",
+    "waitlist:remote": "npx wrangler@4.171.1 d1 execute aga-pay-waitlist --remote --command \"SELECT created_at, name, email, company, employees, state, message FROM waitlist ORDER BY created_at DESC\""
   },
   "dependencies": {
     "clsx": "^2.1.1",

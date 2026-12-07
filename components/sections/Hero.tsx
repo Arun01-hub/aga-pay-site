@@ -27,10 +27,10 @@ export function Hero() {
               {heroContent.subheadline}
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <Button href={siteConfig.links.startFree} size="lg">
+              <Button href={siteConfig.links.earlyAccess} size="lg">
                 {heroContent.primaryCta}
               </Button>
-              <Button href={siteConfig.links.demo} variant="outline" size="lg">
+              <Button href={siteConfig.links.features} variant="outline" size="lg">
                 {heroContent.secondaryCta}
               </Button>
             </div>

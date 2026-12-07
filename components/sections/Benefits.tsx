@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
-import { benefits } from "@/lib/content";
+import { benefits, payrollMonthSteps } from "@/lib/content";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
@@ -13,8 +13,8 @@ export function Benefits() {
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <div>
             <SectionHeading
-              title="Simpler, safer, more automated"
-              subtitle="From data import to payroll approval, aga-pay follows a clear rhythm: AI assists, your team reviews, and business rules stay in control."
+              title="Built around the payroll month"
+              subtitle="aga-pay follows the way payroll is actually done: work it out, check it, approve it, then lock it."
               centered={false}
             />
             <ul className="mt-10 space-y-5">
@@ -46,36 +46,24 @@ export function Benefits() {
             className="relative"
           >
             <div className="rounded-2xl border border-border bg-gradient-to-br from-primary/5 to-accent/5 p-8 lg:p-10">
-              <div className="space-y-6">
-                {[
-                  { label: "Payroll prep time saved", value: "70%", width: "70%" },
-                  { label: "Statutory compliance readiness", value: "98%", width: "98%" },
-                  { label: "HR tickets deflected to AI", value: "45%", width: "45%" },
-                  { label: "Teams using human approval", value: "100%", width: "100%" },
-                ].map((item) => (
-                  <div key={item.label}>
-                    <div className="mb-2 flex justify-between text-sm">
-                      <span className="font-medium text-foreground">
-                        {item.label}
-                      </span>
-                      <span className="font-semibold text-primary">
-                        {item.value}
-                      </span>
+              <h3 className="text-lg font-semibold text-foreground">
+                A payroll month in aga-pay
+              </h3>
+              <ol className="mt-6 space-y-5">
+                {payrollMonthSteps.map((step, index) => (
+                  <li key={step.label} className="flex gap-4">
+                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-white">
+                      {index + 1}
                     </div>
-                    <div className="h-2 overflow-hidden rounded-full bg-white">
-                      <div
-                        className="h-full rounded-full bg-gradient-to-r from-primary to-accent"
-                        style={{ width: item.width }}
-                      />
+                    <div>
+                      <p className="font-medium text-foreground">{step.label}</p>
+                      <p className="mt-0.5 text-sm text-muted leading-relaxed">
+                        {step.description}
+                      </p>
                     </div>
-                  </div>
+                  </li>
                 ))}
-              </div>
-              <p className="mt-8 text-xs text-muted leading-relaxed">
-                Illustrative metrics for marketing. AI accelerates preparation and
-                insight; payroll and statutory outcomes depend on your configured
-                rules and approvals.
-              </p>
+              </ol>
             </div>
           </motion.div>
         </div>

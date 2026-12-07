@@ -38,3 +38,6 @@ next-env.d.ts
 
 # vercel
 .vercel
+
+# wrangler local state (local D1 copy)
+/.wrangler/

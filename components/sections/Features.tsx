@@ -3,8 +3,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Bot,
-  Brain,
   Database,
   IndianRupee,
   Shield,
@@ -13,7 +11,9 @@ import {
 } from "lucide-react";
 import {
   featureCategories,
+  featureStatusLabels,
   type FeatureCategoryId,
+  type FeatureStatus,
 } from "@/lib/content";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -23,16 +23,21 @@ const categoryMeta: Record<
   FeatureCategoryId,
   { icon: typeof Sparkles; accent: string }
 > = {
-  "ai-hr": { icon: Sparkles, accent: "from-primary/10 to-accent/5" },
-  "ai-payroll": { icon: Bot, accent: "from-violet-500/10 to-primary/5" },
   "hr-payroll": { icon: Users, accent: "from-slate-100 to-white" },
   "indian-payroll": { icon: IndianRupee, accent: "from-teal-500/10 to-white" },
   "data-migration": { icon: Database, accent: "from-amber-500/10 to-white" },
   security: { icon: Shield, accent: "from-primary/10 to-white" },
+  ai: { icon: Sparkles, accent: "from-violet-500/10 to-white" },
+};
+
+const statusStyles: Record<FeatureStatus, string> = {
+  available: "bg-teal-100 text-teal-800",
+  "in-development": "bg-amber-100 text-amber-800",
+  planned: "bg-slate-100 text-slate-600",
 };
 
 export function Features() {
-  const [activeId, setActiveId] = useState<FeatureCategoryId>("ai-hr");
+  const [activeId, setActiveId] = useState<FeatureCategoryId>("hr-payroll");
   const active = featureCategories.find((c) => c.id === activeId)!;
   const MetaIcon = categoryMeta[activeId].icon;
 
@@ -40,8 +45,8 @@ export function Features() {
     <section id="features" className="bg-muted-bg py-20 lg:py-28">
       <Container>
         <SectionHeading
-          title="Everything you need — with AI built into every workflow"
-          subtitle="Explore capabilities by category. From intelligent copilots to Indian statutory payroll and enterprise-grade control."
+          title="What's included"
+          subtitle="Each feature is marked as built, in development for the first release, or planned for later."
         />
 
         <div className="mt-12 -mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
@@ -93,12 +98,6 @@ export function Features() {
                   </p>
                 </div>
               </div>
-              {(activeId === "ai-hr" || activeId === "ai-payroll") && (
-                <div className="inline-flex items-center gap-2 self-start rounded-full border border-primary/20 bg-white/80 px-3 py-1 text-xs font-medium text-primary">
-                  <Brain className="h-3.5 w-3.5" />
-                  AI-native
-                </div>
-              )}
             </div>
 
             <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -110,7 +109,17 @@ export function Features() {
                   transition={{ duration: 0.3, delay: index * 0.03 }}
                   className="rounded-xl border border-border/80 bg-white/90 p-5 backdrop-blur-sm transition-shadow hover:shadow-md hover:shadow-primary/5"
                 >
-                  <p className="font-medium text-foreground">{feature.name}</p>
+                  <div className="flex items-start justify-between gap-3">
+                    <p className="font-medium text-foreground">{feature.name}</p>
+                    <span
+                      className={cn(
+                        "shrink-0 rounded-full px-2 py-0.5 text-[11px] font-medium",
+                        statusStyles[feature.status]
+                      )}
+                    >
+                      {featureStatusLabels[feature.status]}
+                    </span>
+                  </div>
                   {feature.description && (
                     <p className="mt-2 text-sm text-muted leading-relaxed">
                       {feature.description}
