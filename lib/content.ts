@@ -23,6 +23,7 @@ export const navLinks = [
   { label: "Features", href: "/#features" },
   { label: "Pricing", href: "/#pricing" },
   { label: "FAQ", href: "/#faq" },
+  { label: "Download", href: "/download" },
 ];
 
 export const heroContent = {
@@ -269,7 +270,113 @@ export const footerLinks = {
   product: [
     { label: "Features", href: "/#features" },
     { label: "Pricing", href: "/#pricing" },
+    { label: "Server download", href: "/download" },
     { label: "FAQ", href: "/#faq" },
   ],
   company: [{ label: "Contact", href: "/#early-access" }],
+};
+
+/* ---------------------------------------------------------------------------
+ * Server edition downloads
+ *
+ * Installers are hosted in Cloudflare R2 under `server/<version>/<fileName>`.
+ * The bucket's public address comes from NEXT_PUBLIC_DOWNLOADS_BASE_URL at
+ * build time (see .env.local.example).
+ *
+ * To publish a release: run scripts/publish-server-release.ps1, paste the
+ * entry it prints below (it sets `published`, `releaseDate`, `size` and
+ * `sha256`), then rebuild the site. An entry with `published: false`, or a
+ * build without the base URL, is listed but shown as not yet available.
+ * Newest release first.
+ * ------------------------------------------------------------------------- */
+
+export const downloadsBaseUrl = (process.env.NEXT_PUBLIC_DOWNLOADS_BASE_URL ?? "").replace(/\/+$/, "");
+
+export type ServerRelease = {
+  version: string;
+  channel: "Stable" | "Preview";
+  fileName: string;
+  platform: string;
+  /** True once the installer has been uploaded to R2. */
+  published: boolean;
+  /** ISO date, e.g. "2027-04-15". */
+  releaseDate?: string;
+  /** Human-readable size, e.g. "182 MB". */
+  size?: string;
+  sha256?: string;
+  notes: string[];
+};
+
+/** Public R2 address of a release's installer, or null if it is not downloadable. */
+export function releaseUrl(release: ServerRelease): string | null {
+  if (!release.published || !downloadsBaseUrl) return null;
+  return `${downloadsBaseUrl}/server/${encodeURIComponent(release.version)}/${encodeURIComponent(release.fileName)}`;
+}
+
+/** Public R2 address of the release's `.sha256` checksum file, or null. */
+export function releaseChecksumUrl(release: ServerRelease): string | null {
+  const url = releaseUrl(release);
+  return url && release.sha256 ? `${url}.sha256` : null;
+}
+
+export const serverDownload = {
+  title: "Download aga-pay Server",
+  subtitle:
+    "Install aga-pay on your own Windows server. The installer sets up the web app and API as a Windows service and connects them to your SQL Server.",
+  contactHref: "/#pricing",
+  releases: [
+    {
+      version: "1.0.0",
+      channel: "Stable",
+      fileName: "AganoxLms-Setup-1.0.0-x64.exe",
+      platform: "Windows, 64-bit",
+      published: false,
+      notes: [
+        "Installs the web app and API as the AganoxLmsApi Windows service.",
+        "Detects existing SQL Server instances, or installs SQL Server 2022 Express.",
+        "Upgrades in place: run a newer installer over an existing install; your configuration is kept.",
+      ],
+    },
+  ] as ServerRelease[],
+  requirements: [
+    {
+      component: "Operating system",
+      requirement: "Windows Server 2019 or later, or Windows 10/11 (64-bit, x64)",
+    },
+    {
+      component: "Database",
+      requirement:
+        "SQL Server 2022 Express (installed by setup if no instance is found) or an existing SQL Server instance. LocalDB is not supported.",
+    },
+    {
+      component: ".NET runtime",
+      requirement: "None to install; the runtime is included in the installer.",
+    },
+    { component: "Memory", requirement: "4 GB RAM recommended" },
+    {
+      component: "Disk space",
+      requirement: "About 500 MB for the application, plus space for the database and logs",
+    },
+    { component: "Permissions", requirement: "Local administrator rights to run setup" },
+    {
+      component: "Network",
+      requirement:
+        "Internet access during setup if SQL Server Express is installed. The service listens on port 8080 by default; setup can add the Windows Firewall rule.",
+    },
+    {
+      component: "HTTPS",
+      requirement:
+        "For access from other machines, place IIS or another reverse proxy with a TLS certificate in front of the service.",
+    },
+    {
+      component: "Browser",
+      requirement: "A current version of Chrome, Edge, Firefox or Safari",
+    },
+  ],
+  installSteps: [
+    "Download the installer and, if a checksum is listed, verify it.",
+    "Run the installer as an administrator on the server.",
+    "Choose the SQL Server instance (or let setup install SQL Server Express), the database name and the HTTP port.",
+    "When setup finishes, open http://localhost:8080 (or your chosen port) on the server to sign in.",
+  ],
 };
