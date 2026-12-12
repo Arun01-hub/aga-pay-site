@@ -327,14 +327,19 @@ export const serverDownload = {
   releases: [
     {
       version: "1.0.0",
-      channel: "Stable",
+      channel: "Preview",
       fileName: "AganoxLms-Setup-1.0.0-x64.exe",
       platform: "Windows, 64-bit",
-      published: false,
+      published: true,
+      releaseDate: "2026-12-12",
+      size: "65.6 MB",
+      sha256: "3d71be8c146079cda1ef4307325d5723d311685086238321938c9a6065801df5",
       notes: [
         "Installs the web app and API as the AganoxLmsApi Windows service.",
-        "Detects existing SQL Server instances, or installs SQL Server 2022 Express.",
+        "Detects existing SQL Server instances, or installs SQL Server 2025 Express.",
         "Upgrades in place: run a newer installer over an existing install; your configuration is kept.",
+        "Starts automatically after a reboot, once a local SQL Server is running.",
+        "Preview build: payroll rules have not yet been reviewed by a payroll professional.",
       ],
     },
   ] as ServerRelease[],
@@ -346,7 +351,7 @@ export const serverDownload = {
     {
       component: "Database",
       requirement:
-        "SQL Server 2022 Express (installed by setup if no instance is found) or an existing SQL Server instance. LocalDB is not supported.",
+        "SQL Server 2025 Express (installed by setup if no instance is found) or an existing SQL Server instance. LocalDB is not supported.",
     },
     {
       component: ".NET runtime",
