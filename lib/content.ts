@@ -23,6 +23,7 @@ export const navLinks = [
   { label: "Features", href: "/#features" },
   { label: "Pricing", href: "/#pricing" },
   { label: "FAQ", href: "/#faq" },
+  { label: "Docs", href: "/docs" },
   { label: "Download", href: "/download" },
 ];
 
@@ -270,6 +271,7 @@ export const footerLinks = {
   product: [
     { label: "Features", href: "/#features" },
     { label: "Pricing", href: "/#pricing" },
+    { label: "Documentation", href: "/docs" },
     { label: "Server download", href: "/download" },
     { label: "FAQ", href: "/#faq" },
   ],

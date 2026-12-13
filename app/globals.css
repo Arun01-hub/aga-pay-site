@@ -67,3 +67,70 @@
       );
   }
 }
+
+/* Documentation pages (/docs): Markdown rendered by lib/docs.ts. */
+@layer components {
+  .doc-prose {
+    @apply text-[15px] leading-7 text-foreground;
+  }
+  .doc-prose > * + * {
+    @apply mt-4;
+  }
+  .doc-prose h2 {
+    @apply mt-12 scroll-mt-24 border-t border-border pt-8 text-2xl font-bold tracking-tight;
+  }
+  .doc-prose h3 {
+    @apply mt-8 scroll-mt-24 text-lg font-semibold;
+  }
+  .doc-prose h4 {
+    @apply mt-6 scroll-mt-24 font-semibold;
+  }
+  .doc-prose :is(h2, h3, h4) a {
+    @apply text-inherit no-underline;
+  }
+  .doc-prose a {
+    @apply font-medium text-primary underline decoration-primary/30 underline-offset-2 hover:decoration-primary;
+  }
+  .doc-prose :is(ul, ol) {
+    @apply space-y-1.5 pl-6;
+  }
+  .doc-prose ul {
+    @apply list-disc;
+  }
+  .doc-prose ol {
+    @apply list-decimal;
+  }
+  .doc-prose li::marker {
+    @apply text-muted;
+  }
+  .doc-prose code {
+    @apply rounded bg-muted-bg px-1.5 py-0.5 font-mono text-[13px] ring-1 ring-border;
+  }
+  .doc-prose pre {
+    @apply overflow-x-auto rounded-xl bg-slate-900 p-4 text-[13px] leading-6 text-slate-100;
+  }
+  .doc-prose pre code {
+    @apply bg-transparent p-0 text-inherit ring-0;
+  }
+  .doc-prose blockquote {
+    @apply rounded-r-xl border-l-4 border-primary bg-primary/5 px-4 py-3 text-foreground;
+  }
+  .doc-prose blockquote > * + * {
+    @apply mt-2;
+  }
+  .doc-prose .doc-table {
+    @apply overflow-x-auto rounded-xl border border-border;
+  }
+  .doc-prose table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  .doc-prose th {
+    @apply bg-muted-bg px-4 py-2.5 font-semibold;
+  }
+  .doc-prose td {
+    @apply border-t border-border px-4 py-2.5 align-top;
+  }
+  .doc-prose hr {
+    @apply my-10 border-border;
+  }
+}
