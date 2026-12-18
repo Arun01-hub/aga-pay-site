@@ -14,7 +14,7 @@ export function Benefits() {
           <div>
             <SectionHeading
               title="Built around the payroll month"
-              subtitle="aga-pay follows the way payroll is actually done: work it out, check it, approve it, then lock it."
+              subtitle="Payfold follows the way payroll is actually done: work it out, check it, approve it, then lock it."
               centered={false}
             />
             <ul className="mt-10 space-y-5">
@@ -28,7 +28,7 @@ export function Benefits() {
                   className="flex items-start gap-4"
                 >
                   <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent/10">
-                    <Check className="h-4 w-4 text-accent" />
+                    <Check className="h-4 w-4 text-primary" />
                   </div>
                   <span className="text-lg font-medium text-foreground leading-snug">
                     {benefit}
@@ -47,7 +47,7 @@ export function Benefits() {
           >
             <div className="rounded-2xl border border-border bg-gradient-to-br from-primary/5 to-accent/5 p-8 lg:p-10">
               <h3 className="text-lg font-semibold text-foreground">
-                A payroll month in aga-pay
+                A payroll month in Payfold
               </h3>
               <ol className="mt-6 space-y-5">
                 {payrollMonthSteps.map((step, index) => (

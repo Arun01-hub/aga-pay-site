@@ -1,12 +1,12 @@
 ---
 title: Troubleshooting
-description: Fixes for common problems with installing and running aga-pay Server.
+description: Fixes for common problems with installing and running Payfold Server.
 order: 50
 ---
 
-## aga-pay doesn't open in the browser
+## Payfold doesn't open in the browser
 
-1. On the server, open **Services** and check **AganoxLmsApi** is **Running**. If not, start it.
+1. On the server, open **Services** and check **Payfold Server** (service name `AganoxLmsApi`) is **Running**. If not, start it.
 2. Open `http://localhost:8080/health` on the server. It should say **Healthy**.
 3. From another computer, check that port 8080 is allowed through the Windows firewall (setup adds this rule if **Firewall rule** was ticked).
 
@@ -14,15 +14,15 @@ order: 50
 
 Look at the newest log in `C:\ProgramData\Aganox\LMS\logs\`.
 
-- **Can't connect to SQL Server**: check the SQL Server service (for example **SQL Server (SQLEXPRESS)**) is running, then start AganoxLmsApi again.
-- After a reboot, aga-pay waits for a local SQL Server and Windows retries it after a minute if it fails. If it still won't start, start it by hand once SQL Server is up.
+- **Can't connect to SQL Server**: check the SQL Server service (for example **SQL Server (SQLEXPRESS)**) is running, then start Payfold Server again.
+- After a reboot, Payfold waits for a local SQL Server and Windows retries it after a minute if it fails. If it still won't start, start it by hand once SQL Server is up.
 
 ## Setup fails
 
 Setup stops if SQL Server Express can't be installed, the database can't be reached, or the service doesn't start. The reason is in the installer logs:
 
 - `%TEMP%\Setup Log*.txt`
-- `C:\Program Files\Aganox\LMS\logs\installer\`, especially `install-summary.txt`
+- `C:\Program Files\Payfold\Server\logs\installer\`, especially `install-summary.txt`
 
 Installing SQL Server Express needs an internet connection.
 
@@ -48,4 +48,4 @@ Check their attendance for the month: unmarked absences, half days and unpaid le
 
 ## Getting help
 
-Contact us through the [early access page](/#early-access). Include the aga-pay version, what you were doing, and any message on screen.
+Contact us through the [early access page](/#early-access). Include the Payfold version, what you were doing, and any message on screen.

@@ -1,6 +1,6 @@
 ---
 title: Payroll calculations
-description: Exactly how aga-pay works out each employee's pay, from attendance to net pay.
+description: Exactly how Payfold works out each employee's pay, from attendance to net pay.
 order: 30
 ---
 
@@ -35,7 +35,7 @@ Components calculated as a percentage of basic (such as DA, HRA and PF) follow t
 
 ## 4. Choosing each component's rule
 
-For each active component, in **sort order**, aga-pay uses the rule that is active on the last day of the month. If more than one applies, the highest **priority** wins, then the latest start date. A component with no applicable rule is left out.
+For each active component, in **sort order**, Payfold uses the rule that is active on the last day of the month. If more than one applies, the highest **priority** wins, then the latest start date. A component with no applicable rule is left out.
 
 An override on the employee's salary revision replaces the calculated amount.
 
@@ -90,7 +90,7 @@ Basic pay ₹30,000. DA 12% and HRA 10% of basic, PF 12% of basic, PT ₹200. A 
 
 ## Statutory calculations
 
-The PF and Professional Tax components that come with aga-pay are simple rules: PF is 12% of basic with no wage ceiling, and PT is ₹200 a month for everyone. aga-pay doesn't yet calculate:
+The PF and Professional Tax components that come with Payfold are simple rules: PF is 12% of basic with no wage ceiling, and PT is ₹200 a month for everyone. Payfold doesn't yet calculate:
 
 - the PF wage ceiling, employer PF and EPS contributions;
 - ESI;

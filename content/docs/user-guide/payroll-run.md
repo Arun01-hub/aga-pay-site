@@ -31,7 +31,7 @@ You work with runs on **Payroll → Payroll** (the *Payroll processing* screen).
 2. In the two boxes at the top, enter the **year** and **month** (1–12).
 3. Click **Create run**.
 
-aga-pay creates the run and calculates it straight away. When it finishes you see "Payroll calculated for the selected month", and the run appears in the **Payroll runs** list as `YYYY-MM · Calculated`.
+Payfold creates the run and calculates it straight away. When it finishes you see "Payroll calculated for the selected month", and the run appears in the **Payroll runs** list as `YYYY-MM · Calculated`.
 
 Click the run to see each employee's **Gross**, **Deductions**, **Net** and **LOP days**.
 
@@ -72,9 +72,9 @@ Submitting is optional: someone with the approve permission can approve a **Calc
 
 ## 4. Approve
 
-An approver opens the run and clicks **Approve**. The status becomes **Approved**, and aga-pay records who approved it and when.
+An approver opens the run and clicks **Approve**. The status becomes **Approved**, and Payfold records who approved it and when.
 
-aga-pay doesn't stop the person who prepared the run from also approving it. If you need two people involved, agree that in your process and give the *Approve payroll* permission only to approvers (see [Roles and permissions](/docs/reference/roles-and-permissions)).
+Payfold doesn't stop the person who prepared the run from also approving it. If you need two people involved, agree that in your process and give the *Approve payroll* permission only to approvers (see [Roles and permissions](/docs/reference/roles-and-permissions)).
 
 If an approved run needs changes, click **Recalculate**. It goes back to **Calculated** and must be approved again.
 
@@ -90,8 +90,8 @@ Click **Lock** on an approved run. Locking:
 
 ## 6. Pay your employees
 
-aga-pay doesn't make payments. Use the payroll register (net pay per employee) to make the transfers through your bank. A bank payout file is in development.
+Payfold doesn't make payments. Use the payroll register (net pay per employee) to make the transfers through your bank. A bank payout file is in development.
 
 ## Audit trail
 
-aga-pay records each step of a run (created, calculated, recalculated, submitted, approved, locked) with who did it and when, as well as each payslip download.
+Payfold records each step of a run (created, calculated, recalculated, submitted, approved, locked) with who did it and when, as well as each payslip download.

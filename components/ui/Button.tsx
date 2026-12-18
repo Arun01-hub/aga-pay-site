@@ -14,7 +14,7 @@ const variantStyles: Record<ButtonVariant, string> = {
   primary:
     "bg-primary text-white hover:bg-primary-dark shadow-sm shadow-primary/25",
   secondary:
-    "bg-accent text-white hover:bg-accent-dark shadow-sm shadow-accent/25",
+    "bg-accent text-on-accent hover:bg-accent-dark shadow-sm shadow-accent/25",
   outline:
     "border border-border bg-white text-foreground hover:bg-muted-bg hover:border-primary/30",
   ghost: "text-foreground hover:bg-muted-bg",

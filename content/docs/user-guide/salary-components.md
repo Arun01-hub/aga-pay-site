@@ -4,11 +4,11 @@ description: Set up the earnings and deductions that make up every salary, and h
 order: 20
 ---
 
-Every salary in aga-pay is built from **salary components**: earnings such as Basic Pay or House Rent Allowance, and deductions such as Provident Fund. Each component has a **calculation rule** that says how its amount is worked out each month.
+Every salary in Payfold is built from **salary components**: earnings such as Basic Pay or House Rent Allowance, and deductions such as Provident Fund. Each component has a **calculation rule** that says how its amount is worked out each month.
 
 You manage both on **Payroll → Payroll config**. You need the *Payroll config* permission (Administrator and HR have it).
 
-## Components that come with aga-pay
+## Components that come with Payfold
 
 A new installation already has these components. You can change their rates, switch them off, or add your own.
 
@@ -68,7 +68,7 @@ The **Calculation rules** tab lists every rule with its dates, so you can plan c
 2. Set **Effective from** to 1 April, and **Rate (%)** to the new value.
 3. Click **Save**.
 
-For each payroll month, aga-pay picks the rule that is active on the **last day of that month**. If two rules apply, the one with the higher **Priority** wins, then the one with the later start date. A component with no rule for that month is left out.
+For each payroll month, Payfold picks the rule that is active on the **last day of that month**. If two rules apply, the one with the higher **Priority** wins, then the one with the later start date. A component with no rule for that month is left out.
 
 Rules can't be deleted. To stop one, set its **Effective to** date or untick **Active**.
 

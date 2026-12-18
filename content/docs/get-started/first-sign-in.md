@@ -8,7 +8,7 @@ order: 3
 
 A new installation has one account, the administrator. Your installer or the person who set up the server gives you its email and first password; they aren't published here.
 
-1. Open aga-pay in your browser (for example `http://localhost:8080`).
+1. Open Payfold in your browser (for example `http://localhost:8080`).
 2. The sign-in page opens in Tamil. Click **EN** at the top of the panel to switch to English.
 3. Enter the email and password and click **Sign in**.
 4. You're taken straight to **Change password**. Enter the current password and a new one, then click **Update password**.
@@ -28,7 +28,7 @@ The administrator account is linked to an employee record, **ADMIN001 System Adm
 
 ## Language and theme
 
-aga-pay is available in English and Tamil. On **My profile**, under **Preferences**:
+Payfold is available in English and Tamil. On **My profile**, under **Preferences**:
 
 - **Language**: choose **EN** or **தமிழ்**.
 - **Theme**: choose **Light** or **Dark**.
@@ -37,7 +37,7 @@ These choices are saved in your browser on that computer, so set them on each de
 
 ## Forgotten password
 
-On the sign-in page, click **Forgot password?** and enter your email. In this preview release reset emails aren't delivered: the reset token is written to the server log. Ask your administrator for it, then open `/reset-password` on your aga-pay address, enter your email, the token and a new password. See [Known issues](/docs/reference/known-issues).
+On the sign-in page, click **Forgot password?** and enter your email. In this preview release reset emails aren't delivered: the reset token is written to the server log. Ask your administrator for it, then open `/reset-password` on your Payfold address, enter your email, the token and a new password. See [Known issues](/docs/reference/known-issues).
 
 ## Sessions
 

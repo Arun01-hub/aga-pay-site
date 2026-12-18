@@ -6,7 +6,7 @@ order: 5
 
 This walk-through takes one month from start to finish. It assumes you've completed [Set up your company](/docs/get-started/set-up-your-company).
 
-> Run your first month in parallel with your current payroll and compare the results before relying on aga-pay. See [Known issues](/docs/reference/known-issues).
+> Run your first month in parallel with your current payroll and compare the results before relying on Payfold. See [Known issues](/docs/reference/known-issues).
 
 ## 1. Bring attendance up to date
 

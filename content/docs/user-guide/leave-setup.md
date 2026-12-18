@@ -41,7 +41,7 @@ Click **Policies**, choose a **Leave type** and a **Year**. For each type and ye
 
 Click **Save policy**.
 
-Policies exist for the year aga-pay was installed. In this preview the screen can only edit an existing policy, so a new year's policy can't be added from here yet. See [Known issues](/docs/reference/known-issues).
+Policies exist for the year Payfold was installed. In this preview the screen can only edit an existing policy, so a new year's policy can't be added from here yet. See [Known issues](/docs/reference/known-issues).
 
 ### How balances work
 

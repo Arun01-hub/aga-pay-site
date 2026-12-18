@@ -22,7 +22,7 @@ export const docSections = [
   {
     id: "get-started",
     title: "Get started",
-    description: "Install aga-pay, sign in and set up your company, from first login to your first payroll.",
+    description: "Install Payfold, sign in and set up your company, from first login to your first payroll.",
   },
   {
     id: "user-guide",

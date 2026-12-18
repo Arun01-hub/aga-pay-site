@@ -43,7 +43,7 @@ Add managers before the people who report to them, so you can pick them as manag
 
 ## 7. Opening leave balances
 
-If employees already have leave left from before aga-pay, open each employee's profile and enter it under **Opening balances**.
+If employees already have leave left from before Payfold, open each employee's profile and enter it under **Opening balances**.
 → [Onboard employees](/docs/user-guide/employees#opening-leave-balances)
 
 ## 8. Roles and approvers

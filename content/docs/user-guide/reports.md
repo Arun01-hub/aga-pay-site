@@ -40,4 +40,4 @@ Go to **Reports** (*Reports* permission). Managers see their own team; HR and Ad
 | **Yearly summary** | Year | Approved leave by department and leave type, for the year. | Export only |
 | **Employee leave** | From, To | Every request in the period, with its status. | Export only |
 
-Exports use column headings in the language you're using in aga-pay.
+Exports use column headings in the language you're using in Payfold.

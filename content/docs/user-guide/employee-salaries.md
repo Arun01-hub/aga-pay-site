@@ -26,7 +26,7 @@ When you create an employee, tick **Set salary now** to enter their salary on th
 
 ## How revisions are chosen
 
-For each payroll month, aga-pay uses the revision with the latest **Effective from** date that is on or before the **last day of the month**. You don't need to close the old revision; the newer one takes over from its start date.
+For each payroll month, Payfold uses the revision with the latest **Effective from** date that is on or before the **last day of the month**. You don't need to close the old revision; the newer one takes over from its start date.
 
 A revision that starts in the middle of a month applies to the whole of that month. If you need part-month pay at the old rate, add the difference as an [arrear](/docs/user-guide/arrears).
 

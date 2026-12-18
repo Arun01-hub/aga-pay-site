@@ -5,10 +5,9 @@ import { Container } from "@/components/ui/Container";
 function Logo() {
   return (
     <Link href="/" className="flex items-center gap-2.5">
-      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
-        <span className="text-sm font-bold text-white">A</span>
-      </div>
-      <span className="text-lg font-bold text-foreground">{siteConfig.name}</span>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/payfold-mark.svg" alt="" width={32} height={32} className="h-8 w-8" />
+      <span className="font-heading text-lg font-bold text-foreground">{siteConfig.name}</span>
     </Link>
   );
 }

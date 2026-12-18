@@ -13,9 +13,9 @@ import {
 } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Download aga-pay Server — installer and system requirements",
+  title: "Download Payfold Server — installer and system requirements",
   description:
-    "Download the aga-pay Server installer for Windows. Lists available versions and the system requirements for installing on your own server.",
+    "Download the Payfold Server installer for Windows. Lists available versions and the system requirements for installing on your own server.",
 };
 
 function formatDate(iso: string) {
@@ -118,7 +118,7 @@ function ReleaseCard({ release, latest }: { release: ServerRelease; latest: bool
         <ul className="mt-6 space-y-2 border-t border-border pt-6">
           {release.notes.map((note) => (
             <li key={note} className="flex gap-2.5 text-sm text-muted">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
               <span>{note}</span>
             </li>
           ))}

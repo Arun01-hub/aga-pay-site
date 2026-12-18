@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -16,26 +16,25 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aga-pay.aganox.in"),
-  title: "aga-pay — Payroll and HR for Indian businesses",
+  title: "Payfold — Payroll and HR for Indian businesses",
   description:
     "Payroll and HR software for Indian businesses: salary structures, leave and attendance, monthly payroll with approval, and payslips. Early access is open.",
   openGraph: {
-    title: "aga-pay — Payroll and HR for Indian businesses",
+    title: "Payfold — Payroll and HR for Indian businesses",
     description:
       "Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
     type: "website",
-    siteName: "aga-pay",
+    siteName: "Payfold",
   },
   twitter: {
     card: "summary_large_image",
-    title: "aga-pay — Payroll and HR for Indian businesses",
+    title: "Payfold — Payroll and HR for Indian businesses",
     description:
       "Payroll and HR for Indian businesses. Early access is open.",
   },
-  icons: {
-    icon: "/icon.svg",
-  },
 };
+
+export const viewport: Viewport = { themeColor: "#0B6150" };
 
 export default function RootLayout({
   children,
@@ -43,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${jakarta.variable}`}>
+    <html lang="en" data-theme="light" className={`${inter.variable} ${jakarta.variable}`}>
       <body className="min-h-screen">{children}</body>
     </html>
   );

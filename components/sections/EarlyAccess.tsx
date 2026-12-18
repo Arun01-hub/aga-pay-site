@@ -57,13 +57,13 @@ export function EarlyAccess() {
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
                 {earlyAccessContent.title}
               </h2>
-              <p className="mt-4 text-lg text-indigo-100">{earlyAccessContent.subtitle}</p>
+              <p className="mt-4 text-lg text-white/85">{earlyAccessContent.subtitle}</p>
             </div>
 
             <div className="rounded-2xl bg-white p-6 shadow-xl sm:p-8">
               {status.kind === "done" ? (
                 <div className="flex flex-col items-center py-10 text-center" role="status">
-                  <CheckCircle2 className="h-12 w-12 text-accent" />
+                  <CheckCircle2 className="h-12 w-12 text-primary" />
                   <h3 className="mt-4 text-xl font-semibold text-foreground">
                     Thank you
                   </h3>

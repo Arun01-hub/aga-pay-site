@@ -43,7 +43,7 @@ export function Pricing() {
               <ul className="mt-8 flex-1 space-y-3">
                 {tier.features.map((feature) => (
                   <li key={feature} className="flex items-start gap-3 text-sm">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                     <span className="text-muted">{feature}</span>
                   </li>
                 ))}

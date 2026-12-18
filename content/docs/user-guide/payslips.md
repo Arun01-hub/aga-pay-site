@@ -24,7 +24,7 @@ You can download payslips from a run that's been calculated but not locked, to c
 - **Deductions**: each deduction component, including loss of pay.
 - Basic pay, gross pay, total deductions and **net pay**.
 
-Payslips can be produced in English or Tamil, following the language chosen in aga-pay.
+Payslips can be produced in English or Tamil, following the language chosen in Payfold.
 
 ## Employees
 

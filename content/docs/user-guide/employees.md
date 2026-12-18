@@ -4,7 +4,7 @@ description: Add departments and employees, give them a sign-in account, a manag
 order: 10
 ---
 
-Onboarding an employee in aga-pay means four things: their record, their sign-in account, their reporting manager, and their salary. You can do all four on one screen.
+Onboarding an employee in Payfold means four things: their record, their sign-in account, their reporting manager, and their salary. You can do all four on one screen.
 
 You need the *Employees* permissions (Administrator and HR). Managers can view employees but not change them.
 
@@ -42,7 +42,7 @@ To change a department, click **Edit**, update it and click **Update**. Untick *
 
 > **If the account can't be created** (for example the password is too weak, or the email already has an account), the employee record is still saved. Don't click Create again; instead open their profile and use **Link user account**.
 
-aga-pay doesn't yet hold PAN, Aadhaar, UAN or bank account details. Keep these in your existing records for now.
+Payfold doesn't yet hold PAN, Aadhaar, UAN or bank account details. Keep these in your existing records for now.
 
 ## Give an existing employee a sign-in
 
@@ -55,7 +55,7 @@ Give them their email and initial password. They'll be asked to change it at fir
 
 ## Opening leave balances
 
-When you start using aga-pay mid-year, enter the leave each employee has left:
+When you start using Payfold mid-year, enter the leave each employee has left:
 
 1. Open the employee's profile.
 2. Under **Opening balances**, enter the days for each leave type for the current year.

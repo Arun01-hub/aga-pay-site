@@ -1,6 +1,6 @@
 ---
 title: Known issues in 1.0.0
-description: Problems and gaps in the 1.0.0 preview that affect how you use aga-pay, with workarounds.
+description: Problems and gaps in the 1.0.0 preview that affect how you use Payfold, with workarounds.
 order: 40
 ---
 

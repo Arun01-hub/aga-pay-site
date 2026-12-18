@@ -36,7 +36,7 @@ export function PlatformShowcase() {
         >
           {platformHighlights.map((item) => (
             <div key={item} className="flex items-center gap-2 text-sm text-muted">
-              <CheckCircle2 className="h-4 w-4 text-accent" />
+              <CheckCircle2 className="h-4 w-4 text-primary" />
               <span>{item}</span>
             </div>
           ))}

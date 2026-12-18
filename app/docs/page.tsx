@@ -5,9 +5,9 @@ import { DocsShell } from "@/components/docs/DocsShell";
 import { docSections, getSectionDocs } from "@/lib/docs";
 
 export const metadata: Metadata = {
-  title: "aga-pay documentation — get started, user guide and reference",
+  title: "Payfold documentation — get started, user guide and reference",
   description:
-    "How to install aga-pay, onboard employees, manage leave and attendance, and run and approve monthly payroll.",
+    "How to install Payfold, onboard employees, manage leave and attendance, and run and approve monthly payroll.",
 };
 
 const icons = { "get-started": Rocket, "user-guide": BookOpen, reference: Compass } as const;
@@ -15,9 +15,9 @@ const icons = { "get-started": Rocket, "user-guide": BookOpen, reference: Compas
 export default function DocsHome() {
   return (
     <DocsShell>
-      <h1 className="font-heading text-3xl font-bold tracking-tight sm:text-4xl">aga-pay documentation</h1>
+      <h1 className="font-heading text-3xl font-bold tracking-tight sm:text-4xl">Payfold documentation</h1>
       <p className="mt-3 max-w-2xl text-lg text-muted">
-        Everything you need to run payroll and HR in aga-pay, from installing the server and onboarding
+        Everything you need to run payroll and HR in Payfold, from installing the server and onboarding
         employees to approving the monthly payroll run.
       </p>
       <div className="mt-10 grid gap-6 md:grid-cols-3">

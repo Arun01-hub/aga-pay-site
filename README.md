@@ -1,6 +1,6 @@
-# aga-pay Marketing Site
+# Payfold Marketing Site
 
-Modern marketing landing page for **aga-pay** — a payroll & HR platform.
+Modern marketing landing page for **Payfold** — a payroll & HR platform.
 
 **Aganox catalog**: [APP_CATALOG](https://github.com/Arun01-hub/aganox-standards/blob/main/docs/APP_CATALOG.md) · **Target org repo**: `aganox/pay-site`
 

@@ -1,12 +1,12 @@
 ---
-title: What is aga-pay?
-description: An overview of aga-pay, who does what, and how a month of payroll flows from onboarding to approval.
+title: What is Payfold?
+description: An overview of Payfold, who does what, and how a month of payroll flows from onboarding to approval.
 order: 1
 ---
 
-aga-pay is payroll and HR software for Indian businesses. It keeps your employee records, leave and attendance, and salary structures in one place, and turns them into a monthly payroll run that you check, approve and lock.
+Payfold is payroll and HR software for Indian businesses. It keeps your employee records, leave and attendance, and salary structures in one place, and turns them into a monthly payroll run that you check, approve and lock.
 
-aga-pay Server runs on your own Windows computer or server. Your staff use it from a web browser on your network.
+Payfold Server runs on your own Windows computer or server. Your staff use it from a web browser on your network.
 
 > **Preview release.** Version 1.0.0 is a preview. Payroll rules have not yet been reviewed by a payroll professional, and statutory calculations (PF wage ceiling, ESI, state professional tax slabs, TDS) are still in development. Read [Known issues](/docs/reference/known-issues) before using it for real payroll.
 
@@ -24,7 +24,7 @@ aga-pay Server runs on your own Windows computer or server. Your staff use it fr
 
 ## Who does what
 
-aga-pay has four roles. Each person gets one when their sign-in account is created.
+Payfold has four roles. Each person gets one when their sign-in account is created.
 
 | Role | Typical person | Main tasks |
 |---|---|---|
@@ -35,14 +35,14 @@ aga-pay has four roles. Each person gets one when their sign-in account is creat
 
 You can change what each role can do. See [Roles and permissions](/docs/reference/roles-and-permissions).
 
-## A month in aga-pay
+## A month in Payfold
 
 1. **Onboard** new joiners: add the employee, create their sign-in, and set their salary.
 2. **Leave**: employees apply, their manager and HR approve, balances update.
 3. **Attendance**: sync approved leave into attendance and mark any absences.
-4. **Payroll**: create the run for the month. aga-pay calculates each salary from attendance and salary rules.
+4. **Payroll**: create the run for the month. Payfold calculates each salary from attendance and salary rules.
 5. **Adjust**: make one-off changes in salary entry, and add arrears.
 6. **Approve and lock**: an approver approves the run, then it's locked so it can't change.
 7. **Pay and report**: pay through your bank using the payroll register; employees get payslips.
 
-Start with [Install aga-pay Server](/docs/get-started/install), then follow [Set up your company](/docs/get-started/set-up-your-company).
+Start with [Install Payfold Server](/docs/get-started/install), then follow [Set up your company](/docs/get-started/set-up-your-company).

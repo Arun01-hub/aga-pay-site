@@ -8,7 +8,7 @@
  * ------------------------------------------------------------------------- */
 
 export const siteConfig = {
-  name: "aga-pay",
+  name: "Payfold",
   tagline: "Payroll and HR for Indian businesses",
   description:
     "Payroll and HR software for Indian businesses. Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
@@ -121,7 +121,7 @@ export const featureCategories: {
       { name: "Payroll preparation", description: "Gathers attendance, leave and salary changes into a draft run for your review.", status: "planned" },
       { name: "Payslip explainer", description: "Explains why a salary changed, line by line, from the actual calculation.", status: "planned" },
       { name: "Anomaly checks", description: "Flags unusual amounts before a run is approved.", status: "planned" },
-      { name: "Assisted import", description: "Matches your spreadsheet columns to aga-pay's fields.", status: "planned" },
+      { name: "Assisted import", description: "Matches your spreadsheet columns to Payfold's fields.", status: "planned" },
     ],
   },
 ];
@@ -201,7 +201,7 @@ export const pricingTiers = [
   {
     name: "Server edition",
     price: "Contact us",
-    description: "For organisations that want aga-pay on their own server.",
+    description: "For organisations that want Payfold on their own server.",
     features: [
       "Installed on your own server",
       "Your data stays on your premises",
@@ -215,17 +215,17 @@ export const pricingTiers = [
 
 export const faqItems = [
   {
-    question: "Can I use aga-pay today?",
+    question: "Can I use Payfold today?",
     answer:
-      "Not yet. We are working with our first businesses now, ahead of launch in 2027. Join early access and we'll be in touch to show you aga-pay and talk about your payroll.",
+      "Not yet. We are working with our first businesses now, ahead of launch in 2027. Join early access and we'll be in touch to show you Payfold and talk about your payroll.",
   },
   {
     question: "Which statutory deductions do you support?",
     answer:
-      "aga-pay can already hold provident fund and professional tax as simple salary rules. Full support for provident fund, ESI, professional tax by state slab, labour welfare fund and TDS on salary is in development, and a payroll professional will check the calculations before launch.",
+      "Payfold can already hold provident fund and professional tax as simple salary rules. Full support for provident fund, ESI, professional tax by state slab, labour welfare fund and TDS on salary is in development, and a payroll professional will check the calculations before launch.",
   },
   {
-    question: "Is aga-pay AI-powered?",
+    question: "Is Payfold AI-powered?",
     answer:
       "Not yet. An assistant that prepares payroll for your approval and explains payslips is on our roadmap. Calculations will always follow your rules, and nothing will be final until a person approves it.",
   },
@@ -235,14 +235,14 @@ export const faqItems = [
       "Excel and CSV import for employees and salaries is in development, along with year-to-date figures so you can switch in the middle of the year.",
   },
   {
-    question: "Which languages does aga-pay support?",
+    question: "Which languages does Payfold support?",
     answer:
       "English and Tamil today. Hindi, Bengali, Marathi, Telugu, Malayalam and Kannada are in development.",
   },
   {
     question: "Is it in the cloud, or on our own server?",
     answer:
-      "aga-pay runs in the cloud, with each business on its own address. A server edition that you install on your own server will follow.",
+      "Payfold runs in the cloud, with each business on its own address. A server edition that you install on your own server will follow.",
   },
   {
     question: "How much does it cost?",
@@ -254,9 +254,9 @@ export const faqItems = [
 export const earlyAccessContent = {
   title: "Join early access",
   subtitle:
-    "Tell us about your business and we'll get in touch to show you aga-pay. The first three businesses with more than 10 employees get three months free.",
+    "Tell us about your business and we'll get in touch to show you Payfold. The first three businesses with more than 10 employees get three months free.",
   privacyNote:
-    "We use these details only to contact you about aga-pay. We don't share them with anyone else.",
+    "We use these details only to contact you about Payfold. We don't share them with anyone else.",
   employeeBands: [
     { value: "2-10", label: "2 to 10" },
     { value: "11-50", label: "11 to 50" },
@@ -322,9 +322,9 @@ export function releaseChecksumUrl(release: ServerRelease): string | null {
 }
 
 export const serverDownload = {
-  title: "Download aga-pay Server",
+  title: "Download Payfold Server",
   subtitle:
-    "Install aga-pay on your own Windows server. The installer sets up the web app and API as a Windows service and connects them to your SQL Server.",
+    "Install Payfold on your own Windows server. The installer sets up the web app and API as a Windows service and connects them to your SQL Server.",
   contactHref: "/#pricing",
   // 1.0.0 (preview) was withdrawn on 19 December 2026 and its files deleted.
   releases: [] as ServerRelease[],

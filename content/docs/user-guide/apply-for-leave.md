@@ -14,7 +14,7 @@ Your **Dashboard** shows your remaining Casual and Earned Leave, your upcoming a
 
 1. Go to **Leave → My leave** and click **Apply for leave**, or click **Apply** on the dashboard.
 2. Choose the **Leave type**.
-3. Choose the **From** and **To** dates. aga-pay shows the **Calculated duration**, leaving out weekends and holidays.
+3. Choose the **From** and **To** dates. Payfold shows the **Calculated duration**, leaving out weekends and holidays.
 4. For half a day, tick **Half day**, choose the same date for From and To, and choose **First half** or **Second half**.
 5. Add **Remarks** if you want to explain (up to 1,000 characters).
 6. Click **Submit for approval**, or **Save draft** to finish later.

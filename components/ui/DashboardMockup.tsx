@@ -16,7 +16,7 @@ export function DashboardMockup({
   return (
     <div
       className={cn(
-        "overflow-hidden rounded-xl border border-border bg-white shadow-2xl shadow-indigo-500/10",
+        "overflow-hidden rounded-xl border border-border bg-white shadow-2xl shadow-primary/10",
         className
       )}
     >
@@ -28,7 +28,7 @@ export function DashboardMockup({
           <div className="h-3 w-3 rounded-full bg-green-400" />
         </div>
         <div className="mx-auto flex h-6 w-48 items-center justify-center rounded-md bg-white text-xs text-muted">
-          aga-pay
+          Payfold
         </div>
       </div>
 
@@ -89,11 +89,11 @@ export function DashboardMockup({
             )}
           >
             {[
-              { label: "Employees", value: "248", color: "bg-indigo-500" },
-              { label: "Payroll", value: "₹84.2L", color: "bg-teal-500" },
-              { label: "Attendance", value: "96%", color: "bg-violet-500" },
+              { label: "Employees", value: "248", color: "bg-primary" },
+              { label: "Payroll", value: "₹84.2L", color: "bg-[#138A70]" },
+              { label: "Attendance", value: "96%", color: "bg-primary-strong" },
               ...(isShowcase
-                ? [{ label: "Awaiting approval", value: "1", color: "bg-amber-500" }]
+                ? [{ label: "Awaiting approval", value: "1", color: "bg-accent" }]
                 : []),
             ].map((stat) => (
               <div
@@ -145,8 +145,8 @@ export function DashboardMockup({
             <div className="mt-4 space-y-2">
               {[
                 { status: "Ready for approval", tone: "bg-amber-100 text-amber-800" },
-                { status: "Processed", tone: "bg-teal-100 text-teal-800" },
-                { status: "Processed", tone: "bg-teal-100 text-teal-800" },
+                { status: "Processed", tone: "bg-primary-soft text-primary-strong" },
+                { status: "Processed", tone: "bg-primary-soft text-primary-strong" },
               ].map((row, i) => (
                 <div
                   key={i}

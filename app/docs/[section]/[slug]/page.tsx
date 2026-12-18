@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { section, slug } = await params;
   const doc = getDoc(section, slug);
   if (!doc) return {};
-  return { title: `${doc.title} — aga-pay docs`, description: doc.description };
+  return { title: `${doc.title} — Payfold docs`, description: doc.description };
 }
 
 export default async function DocPage({ params }: { params: Promise<Params> }) {

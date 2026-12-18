@@ -24,7 +24,7 @@ Choose a **Role**, tick the permissions it should have, and click **Save role pe
 
 People pick up changed permissions the next time they sign in.
 
-> In this preview, default permissions you remove from a role are added back when the aga-pay service restarts. Added permissions are kept. See [Known issues](/docs/reference/known-issues).
+> In this preview, default permissions you remove from a role are added back when the Payfold service restarts. Added permissions are kept. See [Known issues](/docs/reference/known-issues).
 
 ## Menu
 
@@ -44,12 +44,12 @@ On the **Backup** tab, click **Run backup now**. A `.bak` file is written to the
 
 ### Scheduled backups
 
-In **Settings**, set **Backup.ScheduleEnabled** to `true` and **Backup.ScheduleIntervalHours** to how often to back up, then **Save settings**. aga-pay checks every hour and backs up when the last backup is older than the interval.
+In **Settings**, set **Backup.ScheduleEnabled** to `true` and **Backup.ScheduleIntervalHours** to how often to back up, then **Save settings**. Payfold checks every hour and backs up when the last backup is older than the interval.
 
 Copy backup files to another computer or cloud storage regularly. A backup on the same disk as the database won't help if that disk fails.
 
 ### Restore
 
-On the **Backup** tab, click **Restore** next to a completed backup and confirm. **This replaces all current data** with the backup and signs everyone out. Restart the **AganoxLmsApi** service afterwards if aga-pay doesn't respond.
+On the **Backup** tab, click **Restore** next to a completed backup and confirm. **This replaces all current data** with the backup and signs everyone out. Restart the **Payfold Server** service afterwards if Payfold doesn't respond.
 
-Backups need aga-pay to be running on SQL Server, which is the standard installation.
+Backups need Payfold to be running on SQL Server, which is the standard installation.

@@ -24,14 +24,14 @@ const categoryMeta: Record<
   { icon: typeof Sparkles; accent: string }
 > = {
   "hr-payroll": { icon: Users, accent: "from-slate-100 to-white" },
-  "indian-payroll": { icon: IndianRupee, accent: "from-teal-500/10 to-white" },
+  "indian-payroll": { icon: IndianRupee, accent: "from-primary/10 to-white" },
   "data-migration": { icon: Database, accent: "from-amber-500/10 to-white" },
   security: { icon: Shield, accent: "from-primary/10 to-white" },
   ai: { icon: Sparkles, accent: "from-violet-500/10 to-white" },
 };
 
 const statusStyles: Record<FeatureStatus, string> = {
-  available: "bg-teal-100 text-teal-800",
+  available: "bg-primary-soft text-primary-strong",
   "in-development": "bg-amber-100 text-amber-800",
   planned: "bg-slate-100 text-slate-600",
 };

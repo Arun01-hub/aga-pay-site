@@ -1,6 +1,6 @@
 ---
 title: Statuses
-description: Every status used in aga-pay and what it means.
+description: Every status used in Payfold and what it means.
 order: 20
 ---
 

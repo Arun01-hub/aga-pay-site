@@ -8,7 +8,7 @@ Managers approve their own team's leave; HR gives the final approval. You need t
 
 ## How approval works
 
-When an employee submits a request, aga-pay creates its approval steps:
+When an employee submits a request, Payfold creates its approval steps:
 
 1. **Manager**: the employee's reporting manager. Skipped if the employee has no manager.
 2. **HR**: anyone with the HR or Administrator role.
@@ -37,7 +37,7 @@ Click **History** on the inbox to see requests you've acted on, with the outcome
 
 ## Reminders and notifications
 
-aga-pay prepares notifications when a request is submitted, moves to HR, is approved, rejected or cancelled, and reminds approvers about requests pending for more than three days. In this preview release these emails aren't delivered yet, so check your inbox in aga-pay regularly. See [Known issues](/docs/reference/known-issues).
+Payfold prepares notifications when a request is submitted, moves to HR, is approved, rejected or cancelled, and reminds approvers about requests pending for more than three days. In this preview release these emails aren't delivered yet, so check your inbox in Payfold regularly. See [Known issues](/docs/reference/known-issues).
 
 ## Things to know
 

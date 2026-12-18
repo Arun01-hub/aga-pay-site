@@ -4,7 +4,7 @@ description: Keep each employee's monthly calendar up to date, so payroll knows 
 order: 60
 ---
 
-Attendance tells payroll how many days each employee should be paid for. aga-pay assumes every working day is **Present** unless you say otherwise, so you only record exceptions: leave and absences.
+Attendance tells payroll how many days each employee should be paid for. Payfold assumes every working day is **Present** unless you say otherwise, so you only record exceptions: leave and absences.
 
 Go to **Time & attendance → Attendance**. Viewing needs the *View attendance* permission; marking days needs *Manage attendance* (HR and Administrator).
 
