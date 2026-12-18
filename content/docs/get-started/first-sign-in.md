@@ -6,10 +6,7 @@ order: 3
 
 ## Sign in as the administrator
 
-A new installation has one account, the administrator:
-
-- **Email:** `admin@aganox.local`
-- **Password:** `ChangeMe!123`
+A new installation has one account, the administrator. Your installer or the person who set up the server gives you its email and first password; they aren't published here.
 
 1. Open aga-pay in your browser (for example `http://localhost:8080`).
 2. The sign-in page opens in Tamil. Click **EN** at the top of the panel to switch to English.
@@ -18,7 +15,7 @@ A new installation has one account, the administrator:
 
 New passwords must be at least 8 characters and include an uppercase letter, a lowercase letter, a digit and a symbol.
 
-> Change the administrator password straight away. Every installation starts with the same default password.
+> Change the administrator password straight away, before anyone else can reach the server.
 
 The administrator account is linked to an employee record, **ADMIN001 System Administrator**, in a department called **General**. You can rename both later.
 
