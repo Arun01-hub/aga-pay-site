@@ -160,9 +160,21 @@ export default function DownloadPage() {
               subtitle="Newest first. Each installer upgrades an existing install in place."
             />
             <div className="mt-10 space-y-6">
-              {releases.map((release, i) => (
-                <ReleaseCard key={release.version} release={release} latest={i === 0} />
-              ))}
+              {releases.length === 0 ? (
+                <div className="rounded-2xl border border-border bg-card p-8 text-center shadow-sm">
+                  <p className="font-semibold text-foreground">No version is available to download right now.</p>
+                  <p className="mt-2 text-sm text-muted">
+                    A new release is on its way. Ask us for access and we&apos;ll send it to you when it&apos;s ready.
+                  </p>
+                  <a href={serverDownload.contactHref} className="mt-4 inline-block text-sm font-medium text-primary hover:underline">
+                    Request access
+                  </a>
+                </div>
+              ) : (
+                releases.map((release, i) => (
+                  <ReleaseCard key={release.version} release={release} latest={i === 0} />
+                ))
+              )}
             </div>
           </Container>
         </section>

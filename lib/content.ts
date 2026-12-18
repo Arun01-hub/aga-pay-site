@@ -326,25 +326,8 @@ export const serverDownload = {
   subtitle:
     "Install aga-pay on your own Windows server. The installer sets up the web app and API as a Windows service and connects them to your SQL Server.",
   contactHref: "/#pricing",
-  releases: [
-    {
-      version: "1.0.0",
-      channel: "Preview",
-      fileName: "AganoxLms-Setup-1.0.0-x64.exe",
-      platform: "Windows, 64-bit",
-      published: true,
-      releaseDate: "2026-12-12",
-      size: "65.6 MB",
-      sha256: "3d71be8c146079cda1ef4307325d5723d311685086238321938c9a6065801df5",
-      notes: [
-        "Installs the web app and API as the AganoxLmsApi Windows service.",
-        "Detects existing SQL Server instances, or installs SQL Server 2025 Express.",
-        "Upgrades in place: run a newer installer over an existing install; your configuration is kept.",
-        "Starts automatically after a reboot, once a local SQL Server is running.",
-        "Preview build: payroll rules have not yet been reviewed by a payroll professional.",
-      ],
-    },
-  ] as ServerRelease[],
+  // 1.0.0 (preview) was withdrawn on 19 December 2026 and its files deleted.
+  releases: [] as ServerRelease[],
   requirements: [
     {
       component: "Operating system",
