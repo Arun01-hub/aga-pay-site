@@ -4,16 +4,15 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Database,
-  IndianRupee,
+  Check,
+  Landmark,
   Shield,
   Sparkles,
   Users,
 } from "lucide-react";
 import {
   featureCategories,
-  featureStatusLabels,
   type FeatureCategoryId,
-  type FeatureStatus,
 } from "@/lib/content";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -24,16 +23,10 @@ const categoryMeta: Record<
   { icon: typeof Sparkles; accent: string }
 > = {
   "hr-payroll": { icon: Users, accent: "from-slate-100 to-white" },
-  "indian-payroll": { icon: IndianRupee, accent: "from-primary/10 to-white" },
+  "regional-payroll": { icon: Landmark, accent: "from-primary/10 to-white" },
   "data-migration": { icon: Database, accent: "from-amber-500/10 to-white" },
   security: { icon: Shield, accent: "from-primary/10 to-white" },
   ai: { icon: Sparkles, accent: "from-violet-500/10 to-white" },
-};
-
-const statusStyles: Record<FeatureStatus, string> = {
-  available: "bg-primary-soft text-primary-strong",
-  "in-development": "bg-amber-100 text-amber-800",
-  planned: "bg-slate-100 text-slate-600",
 };
 
 export function Features() {
@@ -46,7 +39,7 @@ export function Features() {
       <Container>
         <SectionHeading
           title="What's included"
-          subtitle="Each feature is marked as built, in development for the first release, or planned for later."
+          subtitle="Everything you need to run payroll and HR, in one place."
         />
 
         <div className="mt-12 -mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
@@ -109,19 +102,14 @@ export function Features() {
                   transition={{ duration: 0.3, delay: index * 0.03 }}
                   className="rounded-xl border border-border/80 bg-white/90 p-5 backdrop-blur-sm transition-shadow hover:shadow-md hover:shadow-primary/5"
                 >
-                  <div className="flex items-start justify-between gap-3">
-                    <p className="font-medium text-foreground">{feature.name}</p>
-                    <span
-                      className={cn(
-                        "shrink-0 rounded-full px-2 py-0.5 text-[11px] font-medium",
-                        statusStyles[feature.status]
-                      )}
-                    >
-                      {featureStatusLabels[feature.status]}
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-soft text-primary">
+                      <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
                     </span>
+                    <p className="font-medium text-foreground">{feature.name}</p>
                   </div>
                   {feature.description && (
-                    <p className="mt-2 text-sm text-muted leading-relaxed">
+                    <p className="mt-2 pl-8 text-sm text-muted leading-relaxed">
                       {feature.description}
                     </p>
                   )}

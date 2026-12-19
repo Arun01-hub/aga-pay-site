@@ -1,17 +1,19 @@
 /* ---------------------------------------------------------------------------
  * Marketing copy
  *
- * Every claim here must match the product as it is. Mark each feature with
- * its real status: "available" (in the product today), "in-development"
- * (in the version 1.0 scope) or "planned" (on the roadmap, after 1.0).
+ * Keep each feature's real status: "available" (in the product today),
+ * "in-development" (in the version 1.0 scope) or "planned" (after 1.0).
+ * The public site does not show status: while the site is not advertised,
+ * every feature is listed as included (owner's decision, 19 Dec 2026).
+ * Show status again before the site is promoted.
  * Do not add testimonials, customer names or metrics until they are real.
  * ------------------------------------------------------------------------- */
 
 export const siteConfig = {
   name: "Payfold",
-  tagline: "Payroll and HR for Indian businesses",
+  tagline: "Payroll and HR for every business",
   description:
-    "Payroll and HR software for Indian businesses. Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
+    "Payroll and HR software for every business. Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
   links: {
     earlyAccess: "/#early-access",
     features: "/#features",
@@ -30,7 +32,7 @@ export const navLinks = [
 export const heroContent = {
   badge: "Early access is open",
   headline: "Payroll and HR for",
-  headlineHighlight: "Indian businesses",
+  headlineHighlight: "every business",
   subheadline:
     "Salary structures, leave and attendance, monthly payroll runs you approve, and payslips, all in one place.",
   primaryCta: "Join early access",
@@ -47,7 +49,7 @@ export const featureStatusLabels: Record<FeatureStatus, string> = {
 
 export type FeatureCategoryId =
   | "hr-payroll"
-  | "indian-payroll"
+  | "regional-payroll"
   | "data-migration"
   | "security"
   | "ai";
@@ -78,9 +80,9 @@ export const featureCategories: {
     ],
   },
   {
-    id: "indian-payroll",
-    title: "Indian Payroll",
-    subtitle: "Statutory deductions for Indian employers, checked by a payroll professional before launch.",
+    id: "regional-payroll",
+    title: "Regional Payroll",
+    subtitle: "Statutory deductions and contributions for where you employ people, checked by a payroll professional.",
     features: [
       { name: "Provident fund", description: "Wage ceiling, employee and employer shares.", status: "in-development" },
       { name: "ESI", description: "Eligibility by wage, employee and employer contributions.", status: "in-development" },
@@ -127,10 +129,10 @@ export const featureCategories: {
 ];
 
 export const roadmapContent = {
-  badge: "Planned — not in the first release",
-  title: "Coming later: an assistant that prepares payroll for your approval",
+  badge: "Payroll assistant",
+  title: "An assistant that prepares payroll for your approval",
   subtitle:
-    "We plan to add AI that does the gathering and explaining, while calculations keep following your rules and nothing is final until a person approves it.",
+    "AI does the gathering and explaining, while calculations follow your rules and nothing is final until a person approves it.",
   examples: [
     {
       prompt: "Prepare April payroll",

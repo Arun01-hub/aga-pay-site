@@ -16,11 +16,11 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aga-pay.aganox.in"),
-  title: "Payfold — Payroll and HR for Indian businesses",
+  title: "Payfold — Payroll and HR for every business",
   description:
-    "Payroll and HR software for Indian businesses: salary structures, leave and attendance, monthly payroll with approval, and payslips. Early access is open.",
+    "Payroll and HR software for every business: salary structures, leave and attendance, monthly payroll with approval, and payslips. Early access is open.",
   openGraph: {
-    title: "Payfold — Payroll and HR for Indian businesses",
+    title: "Payfold — Payroll and HR for every business",
     description:
       "Salary structures, leave and attendance, monthly payroll with approval, and payslips in one place. Early access is open.",
     type: "website",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Payfold — Payroll and HR for Indian businesses",
+    title: "Payfold — Payroll and HR for every business",
     description:
-      "Payroll and HR for Indian businesses. Early access is open.",
+      "Payroll and HR for every business. Early access is open.",
   },
 };
 

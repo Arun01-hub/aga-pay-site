@@ -28,17 +28,14 @@ export function Roadmap() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="rounded-2xl border border-dashed border-border bg-white p-8"
+              className="rounded-2xl border border-border bg-white p-8"
             >
               <div className="flex items-start gap-3">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Sparkles className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-muted">
-                    Planned
-                  </p>
-                  <p className="mt-1 text-xl font-semibold text-foreground">
+                  <p className="text-xl font-semibold text-foreground">
                     &ldquo;{example.prompt}&rdquo;
                   </p>
                 </div>

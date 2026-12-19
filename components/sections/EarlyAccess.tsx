@@ -102,7 +102,7 @@ export function EarlyAccess() {
                       </select>
                     </label>
                     <label className="block text-sm font-medium text-foreground">
-                      State
+                      State or region
                       <input name="state" required maxLength={60} autoComplete="address-level1" className={fieldClass} />
                     </label>
                   </div>

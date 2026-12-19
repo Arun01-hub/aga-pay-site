@@ -90,7 +90,7 @@ export function DashboardMockup({
           >
             {[
               { label: "Employees", value: "248", color: "bg-primary" },
-              { label: "Payroll", value: "₹84.2L", color: "bg-[#138A70]" },
+              { label: "Payroll", value: "4.82M", color: "bg-[#138A70]" },
               { label: "Attendance", value: "96%", color: "bg-primary-strong" },
               ...(isShowcase
                 ? [{ label: "Awaiting approval", value: "1", color: "bg-accent" }]
